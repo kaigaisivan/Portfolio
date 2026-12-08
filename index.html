@@ -8,53 +8,32 @@
   <link rel="stylesheet" href="static/css/style.css">
 </head>
 <body>
-  <header class="intro">
-    <img src="static/images/photo.jpg" alt="Simon Maina" width="480" height="480">
-    <div>
-      <h1>Simon Maina</h1>
-      <p>I build websites and apps, and help small businesses with their social media. I studied Business Information Technology at Murang'a University of Technology and graduated in 2026.</p>
-      <p class="links">
-        <a href="mailto:simonmaina2468@gmail.com">Email</a>
-        <a href="https://wa.me/254790129480">WhatsApp</a>
-        <a href="https://github.com/kaigaisivan">GitHub</a>
-      </p>
-    </div>
-  </header>
-
-  <main>
-    <section>
-      <h2>Projects</h2>
-      <article class="with-shot">
-        <div>
-          <h3>DoomGuard</h3>
-          <p>An Android app for cutting down on doom scrolling. You set a daily limit for the apps that eat your time. When it runs out, a pause screen asks you to breathe and think before carrying on. It also blocks adult sites, and your data stays on your phone.</p>
-          <p class="meta">Kotlin, Jetpack Compose. <a href="https://github.com/kaigaisivan/DoomGuard">Code on GitHub</a></p>
-        </div>
-        <img src="static/images/doomguard.jpg" alt="DoomGuard's pause screen, shown when an app's time is up" width="540" height="1100">
-      </article>
-      <article>
-        <h3>Find My Files</h3>
-        <p>A quick file search for Windows. Type part of a name, filter by file type, or look for words inside text and code files.</p>
-        <p class="meta">Python, SQLite. <a href="https://github.com/kaigaisivan/find-my-files">Code on GitHub</a></p>
-      </article>
-    </section>
-
-    <section>
-      <h2>What I do</h2>
-      <h3>Websites</h3>
-      <p>Simple sites that work well on phones and computers, using HTML, CSS and Bootstrap.</p>
-      <h3>Social media marketing</h3>
-      <p>Helping small businesses promote their brand, reach their audience and bring people to their website.</p>
-      <h3>Data annotation</h3>
-      <p>Labelling data that machine learning models learn from.</p>
-    </section>
-
-    <section>
-      <h2>Get in touch</h2>
-      <p>Email me at <a href="mailto:simonmaina2468@gmail.com">simonmaina2468@gmail.com</a> or send a <a href="https://wa.me/254790129480">WhatsApp message</a> on 0790 129 480.</p>
-    </section>
-  </main>
-
-  <footer>© 2026 Simon Maina</footer>
+<div class="page">
+<header>
+ <img class="me" src="static/images/photo.jpg" alt="Simon Maina">
+ <h1>Simon Maina</h1>
+ <p class="role">Web and app developer</p>
+ <p class="bio">I build websites and apps, and help small businesses with their social media. Business Information Technology graduate, Murang'a University of Technology, 2026.</p>
+ <p class="links"><a class="main" href="mailto:simonmaina2468@gmail.com">Email me</a><a href="https://wa.me/254790129480">WhatsApp</a><a href="https://github.com/kaigaisivan">GitHub</a></p>
+</header>
+<main>
+ <section><h2>Projects</h2>
+  <div class="projects">
+   <article><div class="shot phone"><img src="static/images/doomguard.jpg" alt="DoomGuard pause screen"></div>
+    <div class="text"><h3>DoomGuard</h3><p>An Android app that sets daily limits on distracting apps and shows a pause screen when time is up.</p>
+    <p class="tags"><span>Kotlin</span><span>Jetpack Compose</span></p><a href="https://github.com/kaigaisivan/DoomGuard#readme">View project</a></div></article>
+   <article><div class="shot term"><code>python fast_find.py find report --ext pdf</code></div>
+    <div class="text"><h3>Find My Files</h3><p>Fast file search for Windows. Find files by name or type, or by the words inside text and code files.</p>
+    <p class="tags"><span>Python</span><span>SQLite</span></p><a href="https://github.com/kaigaisivan/find-my-files#readme">View project</a></div></article>
+  </div></section>
+ <section><h2>Services</h2>
+  <div class="services">
+   <div><h3>Websites</h3><p>Sites that work well on phones and computers.</p></div>
+   <div><h3>Social media marketing</h3><p>Helping small businesses reach more people.</p></div>
+   <div><h3>Data annotation</h3><p>Labelling data for machine learning.</p></div>
+  </div></section>
+ <footer>© 2026 Simon Maina. WhatsApp 0790 129 480</footer>
+</main>
+</div>
 </body>
 </html>
