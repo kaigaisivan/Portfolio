@@ -43,7 +43,7 @@ dt{font-weight:600}
 .projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.25rem;margin-top:2rem}
 article{background:var(--paper);border:2px solid var(--ink);padding:1.5rem}
 article a{display:inline-block;margin-top:1rem;font-weight:600}
-article.todo{border-style:dashed;background:#fff6d9}
+.stack{margin-top:1rem;font-weight:600}
 .contact{background:var(--ink);color:var(--white);padding-block:4.5rem}
 .contact p{margin-top:1rem}
 .contact .actions{margin-top:2rem}
