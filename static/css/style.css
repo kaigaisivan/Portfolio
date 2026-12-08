@@ -12,7 +12,7 @@ a{color:#0b5d4b;text-underline-offset:3px}
 a:hover{text-decoration-thickness:2px}
 img{max-width:100%;height:auto}
 .intro{display:flex;gap:2rem;align-items:center}
-.intro img{width:170px;flex:none}
+.intro img{width:150px;height:150px;flex:none;border-radius:50%}
 .links{display:flex;gap:1.25rem;margin-top:1rem}
 section{margin-top:3.5rem}
 article+article{margin-top:2.25rem}
@@ -24,6 +24,6 @@ footer{margin-top:4rem;color:#666;font-size:1rem}
 @media (max-width:560px){
   body{padding-top:1.5rem}
   .intro,.with-shot{flex-direction:column;align-items:flex-start;gap:1.25rem}
-  .intro img{width:150px;margin-left:-20px}
+  .intro img{width:130px;height:130px}
   .with-shot img{width:200px}
 }
