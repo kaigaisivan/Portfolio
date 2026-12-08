@@ -3,98 +3,58 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Simon Maina | Web developer, social media and data annotation</title>
-  <meta name="description" content="Simon Maina, Business Information Technology graduate. Web development, social media marketing and data annotation.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+  <title>Simon Maina</title>
+  <meta name="description" content="Simon Maina builds websites and apps, and works in social media marketing and data annotation.">
   <link rel="stylesheet" href="static/css/style.css">
 </head>
 <body>
-  <header class="wrap top">
-    <a class="name" href="#home">Simon Maina</a>
-    <nav aria-label="Main">
-      <a href="#about">About</a>
-      <a href="#services">Services</a>
-      <a href="#projects">Projects</a>
-      <a href="#contact">Contact</a>
-    </nav>
+  <header class="intro">
+    <img src="static/images/photo.jpg" alt="Simon Maina in a graduation cap" width="530" height="663">
+    <div>
+      <h1>Simon Maina</h1>
+      <p>I build websites and apps, and help small businesses with their social media. I studied Business Information Technology at Murang'a University of Technology and graduated in 2026.</p>
+      <p class="links">
+        <a href="mailto:simonmaina2468@gmail.com">Email</a>
+        <a href="https://wa.me/254790129480">WhatsApp</a>
+        <a href="https://github.com/kaigaisivan">GitHub</a>
+      </p>
+    </div>
   </header>
 
   <main>
-    <section id="home" class="wrap hero">
-      <div>
-        <h1>I build websites and help small businesses get noticed online.</h1>
-        <p class="lead">I'm Simon, a 2026 Business Information Technology graduate from Murang'a University of Technology. I work on websites, apps, social media and data.</p>
-        <p class="actions">
-          <a class="btn" href="https://wa.me/254790129480">Message me on WhatsApp</a>
-          <a class="btn alt" href="#projects">See my work</a>
-        </p>
-      </div>
-      <figure class="box">
-        <figcaption>Simon Maina</figcaption>
-        <div class="photo">
-          <img src="static/images/photo.jpg" alt="Simon Maina in a graduation cap">
-        </div>
-      </figure>
-    </section>
-
-    <section id="about" class="band">
-      <div class="wrap split">
-        <h2>About me</h2>
+    <section>
+      <h2>Projects</h2>
+      <article class="with-shot">
         <div>
-          <p>I studied Business Information Technology, so I look at a website or a social media page from two sides: how it's built, and what it needs to do for the business.</p>
-          <p>I like simple, clean websites, and I'm improving my frontend skills every day.</p>
-          <dl>
-            <dt>Education</dt><dd>Degree in Business Information Technology, Murang'a University of Technology, 2026</dd>
-            <dt>Tools</dt><dd>HTML, CSS, Bootstrap, Python, SQLite, Kotlin, Git and GitHub</dd>
-          </dl>
+          <h3>DoomGuard</h3>
+          <p>An Android app for cutting down on doom scrolling. You set a daily limit for the apps that eat your time. When it runs out, a pause screen asks you to breathe and think before carrying on. It also blocks adult sites, and your data stays on your phone.</p>
+          <p class="meta">Kotlin, Jetpack Compose. <a href="https://github.com/kaigaisivan/DoomGuard">Code on GitHub</a></p>
         </div>
-      </div>
+        <img src="static/images/doomguard.jpg" alt="DoomGuard's pause screen, shown when an app's time is up" width="540" height="1100">
+      </article>
+      <article>
+        <h3>Find My Files</h3>
+        <p>A quick file search for Windows. Type part of a name, filter by file type, or look for words inside text and code files.</p>
+        <p class="meta">Python, SQLite. <a href="https://github.com/kaigaisivan/find-my-files">Code on GitHub</a></p>
+      </article>
     </section>
 
-    <section id="services" class="wrap split">
-      <h2>What I can do for you</h2>
-      <ul class="rows">
-        <li><h3>Web development</h3><p>Responsive websites that work well on phones and computers, built with HTML, CSS and Bootstrap.</p></li>
-        <li><h3>Social media marketing</h3><p>Helping small businesses promote their brand, connect with their audience and bring visitors to their website.</p></li>
-        <li><h3>Data annotation</h3><p>Labelling data so machine learning models can learn to recognise patterns and make predictions.</p></li>
-      </ul>
+    <section>
+      <h2>What I do</h2>
+      <h3>Websites</h3>
+      <p>Simple sites that work well on phones and computers, using HTML, CSS and Bootstrap.</p>
+      <h3>Social media marketing</h3>
+      <p>Helping small businesses promote their brand, reach their audience and bring people to their website.</p>
+      <h3>Data annotation</h3>
+      <p>Labelling data that machine learning models learn from.</p>
     </section>
 
-    <section id="projects" class="band">
-      <div class="wrap">
-        <h2>Projects</h2>
-        <div class="projects">
-          <article>
-            <h3>DoomGuard</h3>
-            <p>An Android app that helps people stop doom scrolling. It sets daily limits for chosen apps, shows a pause screen when time is up, blocks adult sites and keeps all data on the phone.</p>
-            <p class="stack">Built with Kotlin and Jetpack Compose</p>
-            <a href="https://github.com/kaigaisivan/DoomGuard">View DoomGuard on GitHub</a>
-          </article>
-          <article>
-            <h3>Find My Files</h3>
-            <p>A fast file search tool for Windows. Search by name or file type, or for words inside text and code files, using a window or the command line.</p>
-            <p class="stack">Built with Python and SQLite</p>
-            <a href="https://github.com/kaigaisivan/find-my-files">View Find My Files on GitHub</a>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section id="contact" class="contact">
-      <div class="wrap">
-        <h2>Let's work together</h2>
-        <p>Send me an email or a WhatsApp message.</p>
-        <p class="actions">
-          <a class="btn" href="mailto:simonmaina2468@gmail.com">simonmaina2468@gmail.com</a>
-          <a class="btn alt" href="https://wa.me/254790129480">WhatsApp 0790 129 480</a>
-        </p>
-        <p><a href="https://github.com/kaigaisivan">GitHub profile</a></p>
-      </div>
+    <section>
+      <h2>Get in touch</h2>
+      <p>Email me at <a href="mailto:simonmaina2468@gmail.com">simonmaina2468@gmail.com</a> or send a <a href="https://wa.me/254790129480">WhatsApp message</a> on 0790 129 480.</p>
     </section>
   </main>
 
-  <footer class="wrap">© 2026 Simon Maina</footer>
+  <footer>© 2026 Simon Maina</footer>
 </body>
 </html>
