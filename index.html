@@ -1,99 +1,105 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Simon Maina</title>
-    <link rel="stylesheet" href="./static/css/bootstrap.min.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simon Maina | Web developer, social media and data annotation</title>
+  <meta name="description" content="Simon Maina, Business Information Technology graduate. Open to internships and freelance work in web development, social media marketing and data annotation.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="static/css/style.css">
 </head>
 <body>
-    <!-- Navbar -->
-  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
-    <div class="container">
-      <a class="navbar-brand" href="#">MyPortfolio</a>
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
-        <span class="navbar-toggler-icon"></span>
-      </button>
-      <div class="collapse navbar-collapse" id="navbarNav">
-        <ul class="navbar-nav ms-auto">
-          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
-          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
-          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
-          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
-        </ul>
+  <header class="wrap top">
+    <a class="name" href="#home">Simon Maina</a>
+    <nav aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="wrap hero">
+      <div>
+        <h1>I build websites and help small businesses get noticed online.</h1>
+        <p class="lead">I'm Simon, a Business Information Technology graduate. I'm looking for an internship and taking on freelance projects.</p>
+        <p class="actions">
+          <a class="btn" href="https://wa.me/254790129480">Message me on WhatsApp</a>
+          <a class="btn alt" href="#projects">See my work</a>
+        </p>
       </div>
-    </div>
-  </nav>
-
-  <!-- Home Section -->
-  <section id="home" class="py-5 text-center bg-light">
-    <div class="container">
-      <h1 class="display-4">Hi, I'm Simon Maina </h1>
-      <p class="lead">A passionate web developer and tech enthusiast.</p>
-      <a href="#projects" class="btn btn-primary">View Skills</a>
-    </div>
-  </section>
-
-  <!-- About Section -->
-  <section id="about" class="py-5">
-    <div class="container text-center">
-      <h2>About Me</h2>
-      <p class="mt-3">I'm a student developer who loves building simple, clean websites using HTML, CSS, and Bootstrap. I’m learning new technologies and improving my frontend skills every day.</p>
-    </div>
-  </section>
-
-  <!-- Projects Section -->
-  <section id="projects" class="py-5 bg-light">
-    <div class="container text-center">
-      <h2>My skills</h2>
-      <div class="row mt-4">
-        <div class="col-md-4">
-          <div class="card">
-            <img src="./static/images/web development.png" class="card-img-top" alt="Project 1">
-            <div class="card-body">
-              <h5 class="card-title">Web development</h5>
-              <p class="card-text">I build responsive websites built using HTML and Bootstrap.</p>
-            </div>
-          </div>
+      <!-- To add your photo, save it as static/images/photo.jpg (portrait shape works best) -->
+      <figure class="box">
+        <figcaption>Simon Maina</figcaption>
+        <div class="photo">
+          <span>Photo coming soon</span>
+          <img src="static/images/photo.jpg" alt="Simon Maina" onerror="this.remove()">
         </div>
-  
-        <div class="col-md-4">
-          <div class="card">
-            <img src="./static/images/smm2.jpeg" class="card-img-top" alt="social media marketing">
-            <div class="card-body">
-              <h5 class="card-title">Social Media Marketing</h5>
-              <p class="card-text">I help small businesses use social media platforms to promote a brand, connect with an audience driving website traffic..</p>
-            </div>
-          </div>
+      </figure>
+    </section>
+
+    <section id="about" class="band">
+      <div class="wrap split">
+        <h2>About me</h2>
+        <div>
+          <p>I studied Business Information Technology, so I look at a website or a social media page from two sides: how it's built, and what it needs to do for the business.</p>
+          <p>I like simple, clean websites, and I'm improving my frontend skills every day.</p>
+          <dl>
+            <dt>Education</dt><dd>Degree in Business Information Technology</dd>
+            <dt>Tools</dt><dd>HTML, CSS, Bootstrap, Git and GitHub</dd>
+            <dt>Open to</dt><dd>Internships and freelance work</dd>
+          </dl>
         </div>
-        <div class="col-md-4">
-          <div class="card">
-            <img src="./static/images/data annotation.jpeg" class="card-img-top" alt="data annotation">
-            <div class="card-body">
-              <h5 class="card-title">Data Annotation</h5>
-              <p class="card-text">I help machine learning models identify patterns in data and generate predictions.</p>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- Contact Section -->
-  <section id="contact" class="py-5">
-    <div class="container text-center">
-      <h2>Contact Me</h2>
-      <p class="mt-3">Email: <a href="mailto:simonsivan01@gmail.com"target="_blank">simonmaina2468@gmail.com</a></p>
-      <p>Whatsapp: <a href="https://wa.me/0790129480">Whatsapp</a></p>
-    </div>
-  </section>
+    <section id="services" class="wrap split">
+      <h2>What I can do for you</h2>
+      <ul class="rows">
+        <li><h3>Web development</h3><p>Responsive websites that work well on phones and computers, built with HTML, CSS and Bootstrap.</p></li>
+        <li><h3>Social media marketing</h3><p>Helping small businesses promote their brand, connect with their audience and bring visitors to their website.</p></li>
+        <li><h3>Data annotation</h3><p>Labelling data so machine learning models can learn to recognise patterns and make predictions.</p></li>
+      </ul>
+    </section>
 
-  <!-- Footer -->
-  <footer class="bg-dark text-white text-center py-3">
-    <p>&copy; 2025 Simon Maina | All Rights Reserved</p>
-  </footer>
+    <section id="projects" class="band">
+      <div class="wrap">
+        <h2>Projects</h2>
+        <div class="projects">
+          <article>
+            <h3>This portfolio</h3>
+            <p>A one-page responsive site presenting my skills and ways to reach me.</p>
+            <a href="https://github.com/kaigaisivan/Portfolio">View the code</a>
+          </article>
+          <!-- Replace the two placeholders below with real projects before publishing -->
+          <article class="todo">
+            <h3>Your second project</h3>
+            <p>Placeholder: what it does, who it was for, and the tools you used.</p>
+          </article>
+          <article class="todo">
+            <h3>Your third project</h3>
+            <p>Placeholder: class work, a social media campaign or a data task all count.</p>
+          </article>
+        </div>
+      </div>
+    </section>
 
+    <section id="contact" class="contact">
+      <div class="wrap">
+        <h2>Have an internship or a project in mind?</h2>
+        <p>Send me an email or a WhatsApp message.</p>
+        <p class="actions">
+          <a class="btn" href="mailto:simonmaina2468@gmail.com">simonmaina2468@gmail.com</a>
+          <a class="btn alt" href="https://wa.me/254790129480">WhatsApp 0790 129 480</a>
+        </p>
+        <p><a href="https://github.com/kaigaisivan">GitHub profile</a></p>
+      </div>
+    </section>
+  </main>
 
-
-   <script src="./static/js/bootstrap.min.js"></script>
-
-    
+  <footer class="wrap">© 2026 Simon Maina</footer>
 </body>
 </html>
